@@ -1,6 +1,7 @@
 # Config.yml
 * [Settings][configsettings]
 * [Skript update][skriptupdate]
+
 # Configuration
 * [Breaker][breakersettings]
 

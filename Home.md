@@ -59,9 +59,9 @@ This is special block that can break blocks over it and put it on chest above it
 ## AutoMiner
 this block mines ores around and put it to salvage - salvage can be set in furnace, trapped chest, hopper, dropper or chest.  Autominer mine ONLY ores.
 # HOW TO SET SALVAGE
-1, Place chest, hopper, dropper, furnace or trapped chest
-2, use command /autominer set salvage
-3, click on the placed block to set salvage
+1. Place chest, hopper, dropper, furnace or trapped chest
+2. use command /autominer set salvage
+3. click on the placed block to set salvage
 COMPLETE!
 If do you want to set salvage to another location, use /AUTOMINER RESET SALVAGE![/SPOILER]
 

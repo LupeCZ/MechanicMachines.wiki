@@ -70,13 +70,13 @@ This block check logs in some radius and then but them and put them into chest a
 # Commands
 This skript haven´t got a lot of commands. The most things is configurable in config or locales files
 givebb <player> - give breaker to player
-/givefg <player> - give foodgenerator to player
+`/givefg <player> - give foodgenerator to player
 /givewc <player> - give WoodCutter to player
 /mm reload config - reload config file
 /mm reload locales - reload locales file
 /giveautominer <player> - give autominer to player
 /givetm <player> - give tamer to player
-/mm version - get informations of versions
+/mm version - get informations of versions`
 
 # Permissions
 *MechanicMachines.give.breaker - allow player to do /givebb

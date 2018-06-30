@@ -25,4 +25,6 @@ This value define how many blocks will breaker destroy. Its usefull if you don't
 This value defines if breaker could be used  
 No, look to log part.  
 `all: 'true'`  
-This define if MechanicMachines could logging destroing/placing breaker in file where all writen all players. This file is located in MechanicMachines/logs/breaker/Break/Place/all.txt  
+This define if MechanicMachines could logging destroing/placing breaker in file where are writen all players. This file is located in MechanicMachines/logs/breaker/<Break/Place>/all.txt  
+`player: 'true'`  
+This define if MechanicMachines could logging destroing/placing breaker in file where is writen event player. This file is located in MechanicMachines/logs/breaker/<Break/Place>/Players/<player>txt..

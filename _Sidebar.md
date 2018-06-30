@@ -1,15 +1,10 @@
-# Overview
-* [Breaker][basic]
-
-[basic]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
 # Configuration
-* [Breaker][usermanual]
+* [Breaker][breakersettings]
 
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[usermanual]: [breakersettings]
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
 
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
+[breakersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings

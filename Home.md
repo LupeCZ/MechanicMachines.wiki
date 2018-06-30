@@ -69,7 +69,7 @@ If do you want to set salvage to another location, use /AUTOMINER RESET SALVAGE
 This block check logs in some radius and then but them and put them into chest above it. It loop on intervals which can be set in config.yml.
 # Commands
 This skript haven´t got a lot of commands. The most things is configurable in config or locales files.
-* /givebb <player> - give breaker to player
+*/givebb <player> - give breaker to player
 */givefg <player> - give foodgenerator to player
 */givewc <player> - give WoodCutter to player
 */mm reload config - reload config file

@@ -63,9 +63,8 @@ If do you want to set salvage to another location, use /AUTOMINER RESET SALVAGE!
 
 ## WoodCutter
 This block check logs in some radius and then but them and put them into chest above it. It loop on intervals which can be set in config.yml.
-Config.yml
-`
-options:
+# Config.yml
+`options:
   Skript:
     prefix: §0§l[§6§lMechanic Machines§0§l] #Prefix of Skript
     checkupdates: 'true' #if Skript could find updates

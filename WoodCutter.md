@@ -25,13 +25,13 @@ Here you can define lore of WodCutter. Lore will be shown when you will have Wod
 `use: 'true'`  
 This value defines if WodCutter could be used  
 Now, look to radius part.  
-`` `     
+```     
     radius:
        player: '10'
 ``` 
 WoodCutter work with players on server - it select them and then select all blocks in some radius around them. Here you can set radius FROM player TO WoodCutter
 ![](https://i.imgur.com/j5gChO0.png)
-`` `     
+```     
     radius:
        block: '10' 
 ``` 

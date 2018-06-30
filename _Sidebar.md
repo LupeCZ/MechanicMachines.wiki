@@ -1,6 +1,6 @@
 # Config.yml
 * [Settings][configsettings]
-* [Skript update][skriptupdate]
+* [Update][skriptupdate]
 
 # Configuration
 * [Breaker][breakersettings]
@@ -14,4 +14,4 @@
 [breakersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
 [breakerexample]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
 [Configsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/config.yml
-[skripupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version
+[skriptupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version

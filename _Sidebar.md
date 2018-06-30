@@ -1,4 +1,4 @@
-# Config
+# Config.yml
 * [Settings][configsettings]
 
 # Configuration

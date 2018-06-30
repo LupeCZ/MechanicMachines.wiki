@@ -6,7 +6,7 @@ Have you ever wanted to have Machines? Fine, you can have it with this Skript!
 - Skript
 - Vault
 - Compatible economy plugin
-- SkQuery[/SPOILER]
+- SkQuery
 
 # Opportunities
 - Logging breaking/placing machines

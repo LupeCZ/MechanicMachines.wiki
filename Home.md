@@ -1,30 +1,30 @@
 Have you ever wanted to have Machines? Fine, you can have it with this Skript!
 
-Requirements
-[SPOILER="Requirements"]- SkUtilities
+# Requirements
+- SkUtilities
 - WildSkript
 - Skript
 - Vault
 - Compatible economy plugin
 - SkQuery[/SPOILER]
 
-Opportunities
+# Opportunities
 - Logging breaking/placing machines
 - fully configuratible shop
 - very easy to use and configure
 
-Installation
-[SPOILER="Installation"]1, Download Skript and put it to root/plugins
+# Installation
+1, Download Skript and put it to root/plugins
 2, Download SKUtilities and put it to root/plugins
 3, Download WildSkript and put it to root/plugins
 4, Download SkQuery and put it to root/plugins
 5, Restart the server
 6, Download MechanicMachines and put it to Skript/scripts file
 7, Write /sk reload MechanicMachines
-Complete![/SPOILER]
+Complete[/SPOILER]
 
-How to update
-[SPOILER="Upgrade"]First way - Manually
+# How to update
+First way - Manually
 Manually update is to own risk!
 This way is WITHOUT lose data (reset config.yml and locales to default)
 1, Open files locale/en.yml, locale/cz.yml and config.yml
@@ -35,36 +35,36 @@ This way is WITHOUT lose data (reset config.yml and locales to default)
 6, delete old MechanicMachines.sk and upload new
 7, Restart your server
 
-Second way - AUTOMATICALLY
+# Second way - AUTOMATICALLY
 This way is 100% safe, but it is with lose data! (reset config.yml and locales to default)
 1, Delete folder Mechanic Machines
 2, Delete file in Skript/scripts/MechanicMachines.sk
 3, Download new version of MechanicMachines
 4, put new version to Skript/scripts
-5, Restart the server[/SPOILER]
+5, Restart the server
 
-Machines
+# Machines
 It contains 5 machines - FoodGenerator, Tamer, Breaker, WoodCutter and AutoMiner
 
-FoodGenerator - Emerald block that can generate food - you can set what food Skript could generate and you can set cooldown between generate. Examples of farms
+## FoodGenerator - Emerald block that can generate food - you can set what food Skript could generate and you can set cooldown between generate. Examples of farms
 
  
-Breaker - This is special block that can break blocks over it and put it on chest above it. IT MUST HAVE CHEST ABOVE IT FOR FUNCTION! This block will break max blocks and then it will be turn off.
+## Breaker - This is special block that can break blocks over it and put it on chest above it. IT MUST HAVE CHEST ABOVE IT FOR FUNCTION! This block will break max blocks and then it will be turn off.
 
-Tamer - This special block can tame mobs around. You need to have chest over tamer and in chest some things - Fish - if do you want to tame ocelot, bone - if do you want to tame wolf or apple - if do you want to tame horse.
+## Tamer - This special block can tame mobs around. You need to have chest over tamer and in chest some things - Fish - if do you want to tame ocelot, bone - if do you want to tame wolf or apple - if do you want to tame horse.
 
-AutoMiner - this block mines ores around and put it to salvage - salvage can be set in furnace, trapped chest, hopper, dropper or chest.  Autominer mine ONLY ores.
-[SPOILER="HOW TO SET SALVAGE"]HOW TO SET SALVAGE
+## AutoMiner - this block mines ores around and put it to salvage - salvage can be set in furnace, trapped chest, hopper, dropper or chest.  Autominer mine ONLY ores.
+HOW TO SET SALVAGE
 1, Place chest, hopper, dropper, furnace or trapped chest
 2, use command /autominer set salvage
 3, click on the placed block to set salvage
 COMPLETE!
 If do you want to set salvage to another location, use /AUTOMINER RESET SALVAGE![/SPOILER]
 
-WoodCutter
+## WoodCutter
 This block check logs in some radius and then but them and put them into chest above it. It loop on intervals which can be set in config.yml.
 Config.yml
-[CODE]
+`
 options:
   Skript:
     prefix: §0§l[§6§lMechanic Machines§0§l] #Prefix of Skript
@@ -155,12 +155,11 @@ options:
         player: 'true'
       Place:
         all: 'true'
-        player: 'true'
+        player: 'true'`
 
-[/CODE]
 
 locale - en.yml
-[CODE]
+`
 message_breaker_break: <prefix> <breakername> §b§lwas succesfully destroyed and gived to you
 message_breaker_placed: <prefix> <breakername> §b§lwas succesfully placed and you must on it
 message_breaker_gived: <prefix> §b§lYou earned <breakername>
@@ -214,12 +213,11 @@ plugin_error_reload: <prefix> §a§l Error! Use /mm reload <config/locales>
 plugin_your_version: <prefix> §aYour version
 plugin_latest_version: <prefix> §6Latest version
 message_nomoney: <prefix> §c§lYou havent got enough money
-message_itembought: <prefix> §c§lYou have bought item
+message_itembought: <prefix> §c§lYou have bought item`
 
-[/CODE]
 
 locale - cz.yml
-[CODE]
+`
 plugin_error_reload: <prefix> §a§l Chyba! Pouzij /mm reload <config/locales>
 message_breaker_break: <prefix> §b§l<breakername> §b§lbyl uspesne znicen a dan do invu
 message_breaker_placed: <prefix> §b§l<breakername> §b§lbyl uspesne polozen a musis ho zapnout
@@ -275,10 +273,9 @@ plugin_your_version: <prefix> §aTva verze
 plugin_latest_version: <prefix> §6Posledni verze
 message_nomoney: <prefix> §c§lNemas dostatek penez
 message_itembought: <prefix> §c§lNakup byl uspesny
+`
 
-[/CODE]
-
-Commands
+# Commands
 This skript haven´t got a lot of commands. The most things is configurable in config or locales files.
 /givebb <player> - give breaker to player
 /givefg <player> - give foodgenerator to player
@@ -289,7 +286,7 @@ This skript haven´t got a lot of commands. The most things is configurable in c
 /givetm <player> - give tamer to player
 /mm version - get informations of versions
 
-Permissions
+# Permissions
 MechanicMachines.give.breaker - allow player to do /givebb
 MechanicMachines.give.foodgenerator - allow player to do /givefg
 MechanicMachines.give.woodcutter - allow player to do /givefg

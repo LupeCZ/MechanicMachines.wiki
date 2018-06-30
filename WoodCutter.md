@@ -27,12 +27,14 @@ This value defines if WodCutter could be used
 Now, look to radius part.  
 `` `     
     radius:
-       player: '10'``` 
+       player: '10'
+``` 
 WoodCutter work with players on server - it select them and then select all blocks in some radius around them. Here you can set radius FROM player TO WoodCutter
 ![](https://i.imgur.com/j5gChO0.png)
 `` `     
     radius:
-       block: '10'``` 
+       block: '10' 
+``` 
 Here you can set radius FROM player TO tree
 No, look to log part.  
 `all: 'true'`  

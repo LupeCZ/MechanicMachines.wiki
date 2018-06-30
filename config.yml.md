@@ -9,7 +9,7 @@ COnfig.yml is main configuration file when you can set the most things. We will 
 `prefix: §0§l[§6§lMechanic Machines§0§l]`  
 This define main prefix of Skript - you will see it in messages, in commands etc.  
 `checkupdates: true`
-This value configurate if Skript you check for updates.  I recommended to keep it on true, because there can be IMPORTANT bug fixes.
+This value configurate if Skript you check for updates.  I recommended to keep it on true, because there can be IMPORTANT bug fixes.  
 ` version: '1.6'`
 This value is AUTOMATICALLY set after install. Please don't touch it if you don't want to make manually update of Skript. This allows MechanicMachines to check updates.   
 

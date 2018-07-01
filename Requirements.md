@@ -1,0 +1,6 @@
+- SkUtilities  
+- WildSkript  
+- Skript  
+- Vault  
+- Compatible economy plugin (Iconomy, Coins, Essentials)  
+- SkQuery  

@@ -3,6 +3,8 @@
 * [installation][skriptinstall]
 * [Settings][configsettings]
 * [Update][skriptupdate]
+* [Commands][skriptcommands]
+* [Permissions][skriptpermissions]
 
 # Configuration
 * [Breaker][breakersettings]
@@ -27,3 +29,5 @@
 [skriptupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version
 [skriptinstall]: https://github.com/LupeCZ/MechanicMachines/wiki/Installation
 [skriptreq]: https://github.com/LupeCZ/MechanicMachines/wiki/Requirements
+[skriptperms]: https://github.com/LupeCZ/MechanicMachines/wiki/Permissions
+[skriptcommands]: https://github.com/LupeCZ/MechanicMachines/wiki/Commands

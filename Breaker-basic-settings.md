@@ -27,4 +27,4 @@ No, look to log part.
 `all: 'true'`  
 This define if MechanicMachines could logging destroing/placing breaker in file where are writen all players. This file is located in MechanicMachines/logs/breaker/<Break/Place>/all.txt  
 `player: 'true'`  
-This define if MechanicMachines could logging destroing/placing breaker in file where is writen event player. This file is located in MechanicMachines/logs/breaker/<Break/Place>/Players/<player>txt..
+This define if MechanicMachines could logging destroing/placing breaker in file where is writen event player. This file is located in MechanicMachines/logs/breaker/<Break/Place>/Players/[player].txt.

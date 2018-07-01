@@ -21,8 +21,8 @@ look into file config.yml.
 This options define how will be called and show Tamer, you can set your own name, for example: MakeMyPet :)  
 `    lore:  §aThis_special_block|_§acan_tame_entities_in_radius_`  
 Here you can define lore of Tamer. Lore will be shown when you will have Tamer as material (in inventory). You can fully customize it. Symbol | makes new line.   
-`    maxtime: '20''`
-This value defines how many times could Tamer check around and find animals to tame before it will need restart.
+`    maxtime: '20''`  
+This value defines how many times could Tamer check around and find animals to tame before it will need restart.  
 `    cooldown: '10'` 
 This define cooldoown before checking (in seconds)  
 `    radius: '10'`  

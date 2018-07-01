@@ -17,7 +17,7 @@
 [usermanual]: [breakersettings]
 # Examples
 * [Breaker][breakerexample]
-* [FoodGenerator] [foodgeneratorexample]
+* [FoodGenerator][foodgeneratorexample]
 
 [home]: https://github.com/myproject/wiki/Home
 [breakersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings

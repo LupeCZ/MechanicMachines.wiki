@@ -4,7 +4,7 @@
 * [Settings][configsettings]
 * [Update][skriptupdate]
 * [Commands][skriptcommands]
-* [Permissions][skriptpermissions]
+* [Permissions][skriptperms]
 
 # Configuration
 * [Breaker][breakersettings]

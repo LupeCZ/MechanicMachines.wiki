@@ -1,4 +1,4 @@
-# Config.yml
+# Main configuration
 * [Settings][configsettings]
 * [Update][skriptupdate]
 

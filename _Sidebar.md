@@ -1,4 +1,4 @@
-# Main configuration
+# Basic things
 * [Settings][configsettings]
 * [Update][skriptupdate]
 

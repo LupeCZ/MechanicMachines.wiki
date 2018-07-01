@@ -24,7 +24,7 @@
 [amsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/AutoMiner-basic-settings
 [tmsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Tamer-basic-settings
 [fgsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/FoodGenerator-basic-settings
-[breakerexample]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
+[breakerexample]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-example
 [Configsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/config.yml
 [skriptupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version
 [skriptinstall]: https://github.com/LupeCZ/MechanicMachines/wiki/Installation

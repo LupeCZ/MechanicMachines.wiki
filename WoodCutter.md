@@ -36,6 +36,11 @@ WoodCutter work with players on server - it select them and then select all bloc
        block: '10' 
 ``` 
 Here you can set radius FROM player TO tree
+``` 
+    check:
+      cooldown: '10'
+``` 
+This value defines cooldoown between checks if there is any tree.
 No, look to log part.  
 `all: 'true'`  
 This define if MechanicMachines could logging destroing/placing WodCutter in file where are writen all players. This file is located in MechanicMachines/logs/WodCutter/<Break/Place>/all.txt  

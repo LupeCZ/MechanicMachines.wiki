@@ -17,7 +17,7 @@ This is configuration of breaker that break 64 blocks before automatically turni
 This is configuration of breaker that break 20 stacks of blocks before automatically turning off, is named "M" and logging breaking into file player.txt and breaking into file all.txt 
 ```
   breaker:
-    name: §0§l[§6§lMyMiner§0§l]
+    name: [M]
     lore: §aThis_special_block|_§acan_mine_blocks_and_put_|_§ato_chest_below_it.
     max_blocks_break: '1280'
     use: 'true'

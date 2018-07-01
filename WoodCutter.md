@@ -42,4 +42,4 @@ This define if MechanicMachines could logging destroing/placing WodCutter in fil
 `player: 'true'`  
 This define if MechanicMachines could logging destroing/placing WodCutter in file where is writen event player. This file is located in MechanicMachines/logs/WodCutter/<Break/Place>/Players/[player].txt.  
 # Player  
-Setting by player is ultimatly easy. Player only place FoodGenerator and then click on it to on/off. It will start to generate. Player can make water pool to move all food into hopper and then into chest.
+Setting by player is ultimatly easy. Player only place WoodCutter and then click on it to on/off. It will start to mine. Player can make big farm by hoppers and chests :) 

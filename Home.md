@@ -1,5 +1,7 @@
 Have you ever wanted to have Machines? Fine, you can have it with this Skript!
 
+# Download
+https://www.spigotmc.org/resources/mechanic-machines-•-configurable•-no-bugs-•-logging-•-new-machine.45714/
 # Requirements
 - SkUtilities
 - WildSkript

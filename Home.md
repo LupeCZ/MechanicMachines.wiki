@@ -65,27 +65,27 @@ this block mines ores around and put it to salvage - salvage can be set in furna
 COMPLETE!
 If do you want to set salvage to another location, use /AUTOMINER RESET SALVAGE
 
-## WoodCutter
-This block check logs in some radius and then but them and put them into chest above it. It loop on intervals which can be set in config.yml.
-# Commands
-This skript haven´t got a lot of commands. The most things is configurable in config or locales files
-givebb <player> - give breaker to player
-`/givefg <player> - give foodgenerator to player
-/givewc <player> - give WoodCutter to player
-/mm reload config - reload config file
-/mm reload locales - reload locales file
-/giveautominer <player> - give autominer to player
-/givetm <player> - give tamer to player
-/mm version - get informations of versions`
+## WoodCutter  
+This block check logs in some radius and then but them and put them into chest above it. It loop on intervals which can be set in config.yml.  
+# Commands  
+This skript haven´t got a lot of commands. The most things is configurable in config or locales files  
+givebb <player> - give breaker to player  
+`/givefg <player> - give foodgenerator to player  
+/givewc <player> - give WoodCutter to player  
+/mm reload config - reload config file  
+/mm reload locales - reload locales file  
+/giveautominer <player> - give autominer to player  
+/givetm <player> - give tamer to player  
+/mm version - get informations of versions  
 
 # Permissions
-*MechanicMachines.give.breaker - allow player to do /givebb
-*MechanicMachines.give.foodgenerator - allow player to do /givefg
-*MechanicMachines.give.woodcutter - allow player to do /givefg
-*MechanicMachines.reload - allow player to do /mm reload
-*MechanicMachines.give.tamer - allow player to do /givetm
-*MechanicMachines.give.autominer - allow player to do /giveautominer
-*MechanicMachines.set.salvage - allow player to do /autominer set salvage
-*MechanicMachines.reset.salvage - allow player to do /autominer reset salvage
-*MechanicMachines.see.version - allow player to do /mm version
+*MechanicMachines.give.breaker - allow player to do /givebb  
+*MechanicMachines.give.foodgenerator - allow player to do /givefg  
+*MechanicMachines.give.woodcutter - allow player to do /givefg  
+*MechanicMachines.reload - allow player to do /mm reload  
+*MechanicMachines.give.tamer - allow player to do /givetm  
+*MechanicMachines.give.autominer - allow player to do /giveautominer  
+*MechanicMachines.set.salvage - allow player to do /autominer set salvage  
+*MechanicMachines.reset.salvage - allow player to do /autominer reset salvage    
+*MechanicMachines.see.version - allow player to do /mm version  
 

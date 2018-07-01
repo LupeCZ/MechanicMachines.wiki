@@ -28,5 +28,5 @@ No, look to log part.
 This define if MechanicMachines could logging destroing/placing breaker in file where are writen all players. This file is located in MechanicMachines/logs/breaker/<Break/Place>/all.txt  
 `player: 'true'`  
 This define if MechanicMachines could logging destroing/placing breaker in file where is writen event player. This file is located in MechanicMachines/logs/breaker/<Break/Place>/Players/[player].txt.  
-#Player  
+# Player  
 Setting by player is easy. Player only place Breaker, chest above it and then click on it to on/off. It will start to mine. Player can make hopper from chest to make large farm!

@@ -9,6 +9,7 @@
 * [WoodCutter][woodcuttersettings]
 * [FoodGenerator][fgsettings]
 * [Tamer][tmsettings]
+* [AutoMiner][amsettings]
 
 [usermanual]: [breakersettings]
 # Examples
@@ -18,6 +19,7 @@
 [home]: https://github.com/myproject/wiki/Home
 [breakersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
 [woodcuttersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/WoodCutter-basic-settings
+[amsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/AutoMiner-basic-settings
 [tmsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Tamer-basic-settings
 [fgsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/FoodGenerator-basic-settings
 [breakerexample]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings

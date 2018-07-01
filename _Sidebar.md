@@ -12,12 +12,12 @@
 * [FoodGenerator][fgsettings]
 * [Tamer][tmsettings]
 * [AutoMiner][amsettings]
-* [FoodGenerator] [foodgeneratorexample]
+
 
 [usermanual]: [breakersettings]
 # Examples
 * [Breaker][breakerexample]
-
+* [FoodGenerator] [foodgeneratorexample]
 
 [home]: https://github.com/myproject/wiki/Home
 [breakersettings]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings

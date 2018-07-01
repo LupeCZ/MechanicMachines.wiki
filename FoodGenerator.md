@@ -69,3 +69,5 @@ Not, look to drops part.
       rabbit_stew: 'true'
 ``` 
 Here you can set which types of food can FoodGenerator generate and drop. Use 'false' to block.  
+# Player
+Setting by player is ultimatly easy. Player only place FoodGenerator and then click on it to on/off. It will start to generate. Player can make water pool to move all food into hopper and then into chest. 

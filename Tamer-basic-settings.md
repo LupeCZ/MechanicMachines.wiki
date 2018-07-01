@@ -5,9 +5,9 @@ look into file config.yml.
     use: 'true'
     name: §0§l[§a§lTamer§0§l]
     lore: §aThis_special_block|_§acan_tame_entities_in_radius_
-    maxtime: '20' #max tame time
-    cooldown: '10'  #cooldown before tamed
-    radius: '10' #radius
+    maxtime: '20' 
+    cooldown: '10'  
+    radius: '10' 
     log:
       Break:
         all: 'true'

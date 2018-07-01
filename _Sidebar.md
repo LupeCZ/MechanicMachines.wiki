@@ -1,4 +1,5 @@
 # Basic things
+* [requirements][skriptreq]
 * [installation][skriptinstall]
 * [Settings][configsettings]
 * [Update][skriptupdate]
@@ -19,3 +20,4 @@
 [Configsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/config.yml
 [skriptupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version
 [skriptinstall]: https://github.com/LupeCZ/MechanicMachines/wiki/Installation
+[skriptreq]: https://github.com/LupeCZ/MechanicMachines/wiki/Requirements

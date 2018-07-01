@@ -1,4 +1,5 @@
 # Basic things
+* [installation][skriptinstall]
 * [Settings][configsettings]
 * [Update][skriptupdate]
 
@@ -17,3 +18,4 @@
 [breakerexample]: https://github.com/LupeCZ/MechanicMachines/wiki/Breaker-basic-settings
 [Configsettings]: https://github.com/LupeCZ/MechanicMachines/wiki/config.yml
 [skriptupdate]: https://github.com/LupeCZ/MechanicMachines/wiki/Update-to-new-version
+[skriptinstall]: https://github.com/LupeCZ/MechanicMachines/wiki/Installation
